@@ -1,0 +1,54 @@
+# Wiki for the Social Media Engagement API
+
+## Get the user's engagement level from Twitter
+
+**Request:**  
+`GET` `http://<URL>/api/v1/engagement/twitter/<USERNAME/ID>`
+
+**Response:**  
+```json
+{
+    "status": "OK",
+    "data": {
+        "id": "1",
+        "level": 7
+    }
+}
+```
+
+## Get the user's engagement level from Telegram
+
+**Request:**  
+`GET` `http://<URL>/api/v1/engagement/telegram/<USERNAME/ID>`
+
+**Response:**  
+```json
+{
+    "status": "OK",
+    "data": {
+        "id": "3",
+        "level": 10
+    }
+}
+```
+
+## Get the user's engagement level from Discord
+
+**Request:**  
+`GET` `http://<URL>/api/v1/engagement/discord/<USERNAME/ID>`
+
+**Response:**  
+```json
+{
+    "status": "OK",
+    "data": {
+        "id": "19",
+        "level": 3
+    }
+}
+```
+
+## General instructions
+ - A good request generally leads to a HTTP Status 200.
+ - However, in the case of invalid request data, the response leads to a HTTP Status 400 with an error message.
+ - Level value nested in the response is always expected to range from 0 to an unsigned finite number. Nevertheless, we only consider levels upto 10 while calculating points.
