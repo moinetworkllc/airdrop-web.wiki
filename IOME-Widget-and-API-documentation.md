@@ -110,7 +110,7 @@ Production: https://api.moinet.io/iome/v0 [Will be live from **24th April, 2023*
 ```
 
 #### Fetch user interactions
-**GET**: `/user/<userID>/interactions?offset=0&limit=100 <br />
+**GET**: `/user/<userID>/interactions?offset=0&limit=100` <br />
 **Response**: 
 ```json
 {
