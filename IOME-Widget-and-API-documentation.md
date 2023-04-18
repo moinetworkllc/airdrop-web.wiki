@@ -1,5 +1,3 @@
-# IOME Widget and API documentation
-
 ## IOME Widget [Will be available from **1st May, 2023**]
 ### Installation
 ```sh
