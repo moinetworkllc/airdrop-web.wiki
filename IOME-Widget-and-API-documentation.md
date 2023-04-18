@@ -35,7 +35,7 @@ Production: https://api.moinet.io/iome/v0 [Will be live from **24th April, 2023*
 
 ### APIs
 #### Fetch Email & Phone verification status
-**GET**: `/user/<userID>/digitalme?dimension=personal&attributes=email, phone`
+**GET**: `/user/<userID>/digitalme?dimension=personal&attributes=email, phone` <br />
 **Response**: 
 ```json
 {
@@ -60,7 +60,7 @@ Production: https://api.moinet.io/iome/v0 [Will be live from **24th April, 2023*
 ```
 
 #### Fetch KYC Status
-**GET**: `/user/<userID>/digitalme?dimension=personal&attributes=kyc`
+**GET**: `/user/<userID>/digitalme?dimension=personal&attributes=kyc` <br />
 **Response**: 
 ```json
 {
@@ -85,7 +85,7 @@ Production: https://api.moinet.io/iome/v0 [Will be live from **24th April, 2023*
 ```
 
 #### Fetch Twitter, Telegram and Discord verification statuses
-**GET**: `/user/<userID>/digitalme?social=social&attributes=twitter,telegram,discord`
+**GET**: `/user/<userID>/digitalme?social=social&attributes=twitter,telegram,discord` <br />
 **Response**: 
 ```json
 {
@@ -110,7 +110,7 @@ Production: https://api.moinet.io/iome/v0 [Will be live from **24th April, 2023*
 ```
 
 #### Fetch user interactions
-**GET**: `/user/<userID>/interactions?offset=0&limit=100
+**GET**: `/user/<userID>/interactions?offset=0&limit=100 <br />
 **Response**: 
 ```json
 {
