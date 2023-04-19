@@ -19,7 +19,7 @@
 ## Get the user's engagement level from Telegram
 
 **Request:**  
-`GET` `https://qa-sm.moinet.io/api/v1/engagement/telegram/<USERNAME/ID>`
+`GET` `https://qa-sm.moinet.io/api/v1/engagement/telegram/<USERNAME OR ID>`
 
 **Response:**  
 ```json
@@ -35,7 +35,7 @@
 ## Get the user's engagement level from Discord
 
 **Request:**  
-`GET` `https://qa-sm.moinet.io/api/v1/engagement/discord/<USERNAME/ID>`
+`GET` `https://qa-sm.moinet.io/api/v1/engagement/discord/<USERNAME OR ID>`
 
 **Response:**  
 ```json
