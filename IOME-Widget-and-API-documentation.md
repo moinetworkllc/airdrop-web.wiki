@@ -140,7 +140,7 @@ Production: https://api.moinet.io/iome/v0 [Will be live from **24th April, 2023*
 ```
 
 #### Query for number of avatars created by user
-Filter user interactions array with `{ attr: { $includes: "Avatar" }, action: "Created" }`
+Filter user interactions array with `{ namespace: { $includes: "Avatar" }, action: "Created" }`
 
 #### Query for number of applications the user partOf
 Filter user interaction array with `{ action: "Joined" }`
