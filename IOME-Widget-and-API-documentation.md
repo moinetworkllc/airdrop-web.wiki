@@ -10,19 +10,15 @@ import { Login } from "iome-widget"
 function App() {
   return (
     <Login 
-      nameSpace="claimApp"
-      onComplete={(err, authenticationStatus, iome) => {
-        if(err) {
-          // handle error
-        }
-        if(authenticationStatus) {
-          console.log(iome); // { userName, userID, wallet }
-          // Take the user to application
-          // Use can use wallet instance for signing and verification
-        }
+      onSuccess={(result) => {
+        console.log("UserID : ", result.userid)
+        console.log("Auth Token : ", result.authToken)
+        console.log("IOMe Object : ", result.iome);
+        // iome.utils.mDecode
+        // iome.utils.mEncode
+        // iome.wallet.isUnLocked
       }
     }
-    unlockWallet
     />
   );
 }
