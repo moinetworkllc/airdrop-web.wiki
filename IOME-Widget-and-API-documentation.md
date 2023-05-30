@@ -144,4 +144,4 @@ Filter user interactions array with `{ action: "Joined" }`
 #### Query if user hosted any node in the month of `May 2022`
 Filter user interactions array with `{ namespace: "MOI Net", attr: "Validator", "action": "Created", instant: { $lt: `1650470399` } }`
 * above query will respond with array. If `array.length > 0`, we can say that the user has hosted node(s) in the month of `May 2022`.
-This is a one-time reward. So regardless of how many nodes are hosted in the month of may, maximum points eligible by the user is always capped to 10 tokens only.
+This is a one-time reward. So regardless of how many nodes are hosted in the month of may, maximum points eligible by the user is always capped to 10 points only.
