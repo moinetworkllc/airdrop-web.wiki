@@ -139,4 +139,8 @@ Production: https://api.moinet.io/iome/v0 [Will be live from **24th April, 2023*
 Filter user interactions array with `{ namespace: { $includes: "Avatar" }, action: "Created" }`
 
 #### Query for number of applications the user partOf
-Filter user interaction array with `{ action: "Joined" }`
+Filter user interactions array with `{ action: "Joined" }`
+
+#### Query if user hosted any node before `May 21st, 2022`
+Filter user interactions array with `{ namespace: "MOI Net", attr: "Validator", "action": "Created", instant: { $lt: `1650470399` } }`
+* above query will respond with array. If `array.length > 0`, we can say that the user has hosted the node(s) before `May 21st, 2022`
